@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Stack</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="note-container">
+    
+    <!-- Left icons -->
+    <div class="left-icons">
+      <button id="addBtn"><i class="ri-add-line"></i></button>
+      <button id="upBtn"><i class="ri-arrow-up-line"></i></button>
+      <button id="downBtn"><i class="ri-arrow-down-line"></i></button>
+    </div>
+
+    <!-- Main stack -->
+    <div class="stack" id="stack">
+      <!-- Cards will be dynamically added here -->
+    </div>
+  </div>
+
+  <!-- New Note Form (hidden by default) -->
+  <div class="note-form" id="noteForm" style="display: none;">
+    <div class="form-box">
+      <h2>Create New Note</h2>
+      <form id="createNoteForm">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="name" placeholder="Enter name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Home Town</label>
+          <input type="text" id="hometown" placeholder="Enter hometown" required>
+        </div>
+
+        <div class="form-group">
+          <label>Bookings</label>
+          <input type="number" id="bookings" placeholder="Number of bookings" required>
+        </div>
+
+        <div class="form-group">
+          <label>Profile Image URL</label>
+          <input type="text" id="image" placeholder="Paste image URL" required>
+        </div>
+
+        <div class="form-group">
+          <label for="cardColor">Card Color:</label>
+          <div class="color-picker">
+            <input type="radio" name="cardColor" value="#000000" id="black" checked>
+            <label for="black" class="color-dot" style="background-color: #000000;"></label>
+            
+            <input type="radio" name="cardColor" value="#8B5CF6" id="purple">
+            <label for="purple" class="color-dot" style="background-color: #8B5CF6;"></label>
+            
+            <input type="radio" name="cardColor" value="#F97316" id="orange">
+            <label for="orange" class="color-dot" style="background-color: #F97316;"></label>
+            
+            <input type="radio" name="cardColor" value="#10B981" id="green">
+            <label for="green" class="color-dot" style="background-color: #10B981;"></label>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="submit">Add</button>
+          <button type="button" id="closeForm" class="cancel">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  
+  <script src="notes.js"></script>
+</body>
+</html>
